@@ -1,0 +1,22 @@
+# 录制产物：脚本会把 mp4 写到脚本所在目录，不进仓库
+*.mp4
+
+# 录制起停标志
+.rec_stop_now
+
+# 密钥与证书：任何情况下都不进仓库
+*.p12
+*.jks
+*.keystore
+*.p7b
+*.cer
+*.pem
+*.key
+
+# 环境
+.env
+*.local
+__pycache__/
+*.pyc
+.vscode/
+.idea/
